@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <forms action="/server">
+
+        <div>
+            <label for="username">User name:</label>
+            <input type="text" placeholder="Enter Name" id="username">
+
+        </div>
+
+        <div>
+            <label for="gender">Choose Gender:</label>
+            <select name="Gender" id="gender" autocomplete="sex" required>
+                <option value="">--Please Select--</option>
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="non-binary">Non-Binary</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div><label for="email">Enter your email: </label>
+            <input type="email" id="email" placeholder="Enter Email">
+        </div>
+        <div>Enter Your DOB:
+            <input type="date"><br>
+        </div>
+        <div><label for="password">Enter Your Password:</label>
+            <input type="password" id="password" placeholder="Enter Password">
+        </div>
+        <div><label for="color">Pic your Fav color:</label>
+            <input type="color" id="color">
+        </div>
+        <div>
+            Set the intensity:
+            <input type="range">;
+        </div>
+        <button type="submit">Submit</button>
+        <input type="reset" value="Reset">
+        
+
+    </forms>
+    <hr>
+    <form action="https://www.youtube.com/results">
+        <div><label for="srch">Search any Video:</label>
+        <input type="text" id="srch" placeholder="Search" name="search_query">
+    <button type="submit">Search</button>
+    </div>
+        
+        <div>
+            <input type="checkbox" name="age" id="age">
+            <label for="age">I am 18+</label>
+        </div>
+        <hr>
+        Select Subscription Plan
+        <div>
+            <input type="radio" name="sbscrptn" id="month" value="Monthly">
+            <label for="month">Monthly</label>
+            <input type="radio" name="sbscrptn" id="quart" value="Quarterly">
+            <label for="quart">Quarterly</label>
+            <input type="radio" name="sbscrptn" id="yrly" value="Yearly">
+            <label for="yrly">Yearly</label>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+
+</html>

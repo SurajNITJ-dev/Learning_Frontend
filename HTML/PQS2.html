@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+     Question 1
+ <div style="margin-bottom: 50px; margin-top: 10px;">
+       <table border="black">
+        <caption>Student Information</caption>
+        
+            <tr>
+                <th rowspan="6">Info</th>
+                <th rowspan="2">Name</th>
+                <th colspan="2">Address</th>                
+            </tr>
+            <tr>              
+                <th>City</th>
+                <th>House</th>
+            </tr>
+        
+
+        
+            <tr>                
+                <td>A</td>
+                <td>Delhi</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>B</td>
+                <td>Mumbai</td>
+                <td>2</td>
+            </tr>
+            <tr>                
+                <td>C</td>
+                <td>Kolkata</td>
+                <td>3</td>
+            </tr>
+            <tr>               
+                <td>D</td>
+                <td>Pune</td>
+                <td>4</td>
+            </tr>
+        
+    </table> 
+ </div>
+  <hr>
+     Question 2
+    <form action="/server">
+        <div style="margin-top: 10px; margin-bottom: 20px;">
+            <label for="name">Name</label>
+            <input type="text" name="uname" id="name">
+        </div>
+
+        <div style="margin-top: 20px;">
+            Sex:
+            <input type="radio" name="sex" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="sex" id="fmale">
+            <label for="fmale">Female</label>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <label for="cntry">Country:</label>
+            <select name="cntry" id="cntry" autocomplete="">
+                <option value="">Select an option</option>
+                <option value="India" selected>India</option>
+                <option value="US">USA</option>
+                <option value="canada">Canada</option>
+                <option value="Nepal">Nepal</option>
+                <option value="Bangladesh">Bangladesh</option>
+                <option value="china">China</option>
+                <option value="japan">Japan</option>
+                <option value="israel">Israel</option>
+            </select>
+
+        </div>
+
+        <div style="margin-top: 20px; ">
+            <label for="msg">Message:</label><br>
+            <textarea name="mesag" id="msg" rows="4" cols="40"></textarea>
+        </div>
+
+        <div style="margin-top: 20px; margin-bottom: 20px;">
+            <input type="checkbox" name="subscribe" id="scrb">
+            <label for="scrb">Subscribe?</label>
+        </div>
+        <button type="submit">Submit</button>
+    </form> 
+<hr>
+    Question: 3
+    <h1 style="margin-top: 20px;">Feedback Form</h1>
+    <form action="/server">
+        <div style="margin-bottom: 20px ;" style="margin-top: 20px;">
+            <label for="name"><b>Name:</b></label>
+            <input type="text" name="name" id="name" placeholder="Write your name">
+        </div>
+
+        <div>
+            <label for="email"><b>Email:</b></label>
+            <input type="email" name="email" id="email" placeholder="Write your email">
+        </div>
+
+        <div style="margin-top: 20px;">
+            <label for="mesag"><b>Message:</b></label><br>
+            <textarea name="mesag" id="mesag" rows="4" cols="40"></textarea>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <b>Rate us our of 5:</b><br>
+            <input type="radio" name="rate" id="1" value="1">
+            <label for="1"><b>1</b></label><br>
+
+            <input type="radio" name="rate" id="2" value="2">
+            <label for="2"><b>2</b></label><br>
+
+            <input type="radio" name="rate" id="3" value="3">
+            <label for="3"><b>3</b></label><br>
+
+            <input type="radio" name="rate" id="4" value="4">
+            <label for="4"><b>4 </b></label><br>
+
+            <input type="radio" name="rate" id="5" value="5">
+            <label for="5"><b>5</b></label><br>
+        </div>
+        <div style="margin-top: 20px;">
+            <button type="submit">Send your message!</button>
+        </div>
+
+    </form>
+</body>
+
+</html>
